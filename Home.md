@@ -12,3 +12,6 @@ Welcome to the hatena_blog wiki!
 [c_w_mat11.pdf](https://github.com/user-attachments/files/19734778/c_w_mat11.pdf)
 
 [C_w_mat.pdf](https://github.com/user-attachments/files/19734780/C_w_mat.pdf)
+
+[C_w_mat_ver1.pdf](https://github.com/user-attachments/files/19796090/C_w_mat_ver1.pdf)
+
